@@ -1,0 +1,12 @@
+{
+  "issuer": "CN=My Root CA,O=My CA,C=IR",
+  "not_valid_after": "2026-04-30T13:15:55",
+  "not_valid_before": "2025-04-30T13:14:55",
+  "reason": "revoked",
+  "revoked_at": "2025-04-30T13:15:55",
+  "serial_number": "535439162832976647310116789439338613996289017887",
+  "signature_algorithm": "sha256",
+  "signed_by": "our_ca",
+  "subject": "CN=demo.local,C=IR",
+  "valid": false
+}

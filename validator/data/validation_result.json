@@ -1,0 +1,11 @@
+{
+  "issuer": "CN=R10,O=Let's Encrypt,C=US",
+  "not_valid_after": "2025-05-29T10:57:45",
+  "not_valid_before": "2025-02-28T10:57:46",
+  "note": "issuer not our CA, only validity time was checked",
+  "serial_number": "358385435319069350244931323280074929089661",
+  "signature_algorithm": "sha256",
+  "signed_by": "external_ca",
+  "subject": "CN=www.mozilla.org",
+  "valid": true
+}
